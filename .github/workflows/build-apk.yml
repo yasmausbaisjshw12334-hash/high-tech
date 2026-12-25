@@ -1,4 +1,7 @@
-push:
+name: Build Flutter APK
+
+on:
+  push:
     branches: [ main ]
   workflow_dispatch:
 
